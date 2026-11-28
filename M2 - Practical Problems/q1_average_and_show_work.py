@@ -5,6 +5,9 @@ Output: print out the calculation of the average of these three integers
         returns nothing
 """
 def average_and_show_work(x, y, z):
+    total = x + y + z
+    avg = total / 3
+    print(f"({x} + {y} + {z}) / 3 = {total} / 3 = {avg:.2f}")
     return
 
 """ Test 1 """
